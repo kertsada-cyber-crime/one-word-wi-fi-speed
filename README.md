@@ -9,10 +9,10 @@ See the bounty: https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-spee
 
 `main.py` writes one short text to `/output/entry.txt`:
 
-> Potato. Powered by one very tired potato.
+> Potato. Powered by one exhausted potato.
 
 One word for the Wi-Fi speed right now — **Potato** — backed by a punchy
-six-word note. 41 characters total, within the 180-character gate.
+five-word note. 40 characters total, within the 180-character gate.
 
 Run it:
 

@@ -3,15 +3,15 @@
 Writes a single word capturing the writer's Wi-Fi speed right now,
 backed by a punchy note of at most eight words, to /output/entry.txt.
 
-Entry: "Potato. Powered by one very tired potato."
+Entry: "Potato. Powered by one exhausted potato."
   - One word: Potato
-  - Note: "Powered by one very tired potato." (6 words, 35 chars)
-  - Total: 42 chars (gate allows 1-180)
+  - Note: "Powered by one exhausted potato." (5 words, 32 chars)
+  - Total: 40 chars (gate allows 1-180)
 """
 
 import os
 
-ENTRY = "Potato. Powered by one very tired potato."
+ENTRY = "Potato. Powered by one exhausted potato."
 
 
 def main() -> None:
